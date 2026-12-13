@@ -1,0 +1,11 @@
+﻿Actual report / log,Run status,Time (seconds),Reserved cost (USD)
+01-google.txt,OK,23.52,0.014105
+02-hugging-face.txt,OK,22.73,0.008054
+03-microsoft.txt,OK,20.62,0.021864
+04-nvidia.txt,FAILED,24.18,
+05-adobe.txt,OK,29.32,0.010611
+06-salesforce.txt,OK,24.33,0.013774
+07-shopify.txt,OK,31.1,0.007444
+08-spotify.txt,OK,26.38,0.025702
+09-netflix.txt,OK,208.05,0.010169
+10-github.txt,OK,24.7,0.010708

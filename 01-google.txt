@@ -1,0 +1,35 @@
+# Business brief: Google
+Researched: 2026-12-13 | Public search excerpts only; not independently verified.
+
+## Products and services
+- **Excerpt-supported:** Google Search: primary web search engine with features like images, videos, maps. [3]
+- **Excerpt-supported:** Gemini: conversational generative AI chatbot integrated across Google services. [1] [2]
+
+## Customers
+- **Excerpt-supported:** Google Marketing Platform users improve decision-making with analytics and intelligence tools. [6]
+- **Excerpt-supported:** Google Cloud customers, including DataDome, use Google Cloud for security and threat analysis. [7]
+
+## Online presence
+- **Excerpt-supported:** Google’s global search platform delivers web, image, video results and specialized features for users worldwide. [3]
+
+## Three growth ideas
+- **Proposal:** Introduce a low‑cost Gemini‑powered AI assistant for small business marketing teams to enhance campaign creation and analysis. [5] [16]
+- **Proposal:** Launch a developer‑centered platform offering AI‑enhanced tools for building secure, scalable cloud applications. [5]
+- **Proposal:** Expand Google Cloud’s partnership model to include vertical‑specific AI solutions for industries like retail and finance. [18]
+
+## Verification limits
+- Search snippets may be incomplete, stale or misleading. Review original pages before acting. Growth ideas are hypotheses, not forecasts.
+
+## Sources
+- [1] [List of Google products - Wikipedia](https://en.wikipedia.org/wiki/List_of_Google_products)
+- [2] [Google's products and services - About Google](https://about.google/products/)
+- [3] [Google](https://www.google.com/)
+- [5] [Products and Services | Google Cloud](https://cloud.google.com/products)
+- [6] [Customer Success Stories - Google Marketing Platform](https://marketingplatform.google.com/about/resources/success-stories/)
+- [7] [Customer Stories for Gemini and Google Cloud | Google Cloud](https://cloud.google.com/customers)
+- [16] [Google SWOT Analysis (2026) - Business Model Analyst](https://businessmodelanalyst.com/google-swot-analysis/)
+- [18] [Winning strategies for global expansion - Think with Google APAC](https://business.google.com/en-all/think/future-of-marketing/winning-expansion-strategies-global-growth/)
+
+Private draft saved: C:\Users\LENOVO\Downloads\Guarded_Business_Research_AI\guarded-business-research-ai\reports\google-2026-12-13.md
+Steps: 5/8; reserved estimated cost: $0.014105/$0.05
+

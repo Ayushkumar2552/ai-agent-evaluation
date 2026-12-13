@@ -1,0 +1,35 @@
+# Business brief: GitHub
+Researched: 2026-12-13 | Public search excerpts only; not independently verified.
+
+## Products and services
+- **Excerpt-supported:** GitHub platform providing distributed Git version control, access control, bug tracking, feature requests, task management, continuous integration, graphical interface, and wikis. [1]
+- **Excerpt-supported:** GitHub Expert Services offering practical labs to apply supply chain security products. [2]
+
+## Customers
+- **Excerpt-supported:** Trusted by 90% of Fortune 100 companies and serves 150+ million developers worldwide. [9] [6]
+
+## Online presence
+- **Excerpt-supported:** GitHub’s documentation hub for new users, developers, administrators, and all products. [3]
+- **Excerpt-supported:** GitHub’s channel partner directory enables businesses to find trusted partners. [4]
+
+## Three growth ideas
+- **Proposal:** Enhance AI-powered supply chain security to attract more enterprise customers. [2] [10]
+- **Proposal:** Upgrade platform infrastructure to improve resilience amid AI-driven development growth. [10]
+- **Proposal:** Expand compliance-focused services for government agencies, leveraging existing AI platform. [9]
+
+## Verification limits
+- Search snippets may be incomplete, stale or misleading. Review original pages before acting. Growth ideas are hypotheses, not forecasts.
+- Search coverage: Search failed for customers case studies: DDGSException; Search failed for official online presence GitHub social media: DDGSException
+
+## Sources
+- [1] [GitHub - Wikipedia](https://en.wikipedia.org/wiki/GitHub)
+- [2] [Expert Services - GitHub](https://github.com/services)
+- [3] [GitHub Docs](https://docs.github.com/)
+- [4] [GitHub Services & Channel Partner Directory](https://directory.github.partners/)
+- [6] [business-growth · GitHub Topics · GitHub](https://github.com/topics/business-growth)
+- [9] [Industry solutions - GitHub](https://github.com/solutions/industry)
+- [10] [GitHub Faces Scaling Issues as AI Development Surges](https://devops.com/github-faces-scaling-issues-as-ai-development-surges)
+
+Private draft saved: C:\Users\LENOVO\Downloads\Guarded_Business_Research_AI\guarded-business-research-ai\reports\github-2026-12-13.md
+Steps: 5/8; reserved estimated cost: $0.010708/$0.05
+

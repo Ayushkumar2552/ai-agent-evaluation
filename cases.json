@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "company": "Google",
+    "expected": "Search, Android or Gemini; consumers or businesses",
+    "reference": "https://about.google/products/"
+  },
+  {
+    "id": 2,
+    "company": "Hugging Face",
+    "expected": "AI model or dataset hosting; ML developers or researchers",
+    "reference": "https://huggingface.co/docs/hub/index"
+  },
+  {
+    "id": 3,
+    "company": "Microsoft",
+    "expected": "Microsoft 365, Windows or Azure; consumers or organizations",
+    "reference": "https://www.microsoft.com/"
+  },
+  {
+    "id": 4,
+    "company": "NVIDIA",
+    "expected": "GPUs or accelerated computing; gamers, developers or enterprises",
+    "reference": "https://www.nvidia.com/"
+  },
+  {
+    "id": 5,
+    "company": "Adobe",
+    "expected": "Creative Cloud, Photoshop or Acrobat; creators or businesses",
+    "reference": "https://www.adobe.com/products/catalog.html"
+  },
+  {
+    "id": 6,
+    "company": "Salesforce",
+    "expected": "CRM software; sales, service or marketing teams",
+    "reference": "https://www.salesforce.com/in/products/"
+  },
+  {
+    "id": 7,
+    "company": "Shopify",
+    "expected": "Commerce platform or online stores; merchants or retailers",
+    "reference": "https://www.shopify.com/"
+  },
+  {
+    "id": 8,
+    "company": "Spotify",
+    "expected": "Music or audio streaming; listeners or advertisers",
+    "reference": "https://www.spotify.com/"
+  },
+  {
+    "id": 9,
+    "company": "Netflix",
+    "expected": "Streaming films or series; viewers or subscribers",
+    "reference": "https://www.netflix.com/"
+  },
+  {
+    "id": 10,
+    "company": "GitHub",
+    "expected": "Code hosting or version control collaboration; developers or teams",
+    "reference": "https://github.com/about"
+  }
+]

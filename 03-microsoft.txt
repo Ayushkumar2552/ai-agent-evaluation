@@ -1,0 +1,29 @@
+# Business brief: Microsoft
+Researched: 2026-12-13 | Public search excerpts only; not independently verified.
+
+## Products and services
+- **Excerpt-supported:** Azure cloud platform enabling cost optimization and new capabilities. [2]
+- **Excerpt-supported:** Power Platform allows businesses to build low‑code apps, automations, and conversational agents. [5]
+
+## Customers
+- **Excerpt-supported:** Businesses worldwide use Microsoft solutions to drive innovation and overcome challenges. [1]
+
+## Online presence
+- **Excerpt-supported:** Microsoft's official site hosts customer success stories and Azure resources. [1]
+
+## Three growth ideas
+- **Proposal:** Integrate Copilot Studio into Dynamics 365 to automate customer support and accelerate productivity. [5]
+- **Proposal:** Launch a low‑code Power Platform tier targeting SMBs to streamline workflow creation. [5]
+- **Proposal:** Introduce Azure cost‑optimization services for enterprises to reduce cloud spend. [2]
+
+## Verification limits
+- Search snippets may be incomplete, stale or misleading. Review original pages before acting. Growth ideas are hypotheses, not forecasts.
+
+## Sources
+- [1] [Customer Success Stories | Microsoft Customer Stories](https://www.microsoft.com/en-us/customers/)
+- [2] [Customer and Partner Success Stories | Microsoft Azure](https://azure.microsoft.com/en-us/resources/customer-stories/)
+- [5] [Power Platform and Copilot Studio real-world case studies ...](https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/)
+
+Private draft saved: C:\Users\LENOVO\Downloads\Guarded_Business_Research_AI\guarded-business-research-ai\reports\microsoft-2026-12-13.md
+Steps: 6/8; reserved estimated cost: $0.021864/$0.05
+
